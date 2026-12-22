@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0-rc.5",
-  "url": "https://github.com/Balathorm/vestigia/releases/tag/v1.0.0-rc.5",
-  "notes": "Release Candidate 5: Scansion, Evolution Log, one-click Prosodic installer."
+  "version": "1.0.0-rc.6",
+  "url": "https://github.com/Balathorm/vestigia/releases/tag/v1.0.0-rc.6",
+  "notes": "Release Candidate 6: fixes phantom deletions recorded while an editor was saving."
 }
